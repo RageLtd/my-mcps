@@ -10,7 +10,13 @@
     },
     "github": {
       "type": "http",
-      "url": "https://api.githubcopilot.com/mcp/"
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_TOKEN}"
+      },
+      "environment": {
+        "GITHUB_TOKEN": "$GITHUB_TOKEN"
+      }
     },
     "mcp-clickhouse": {
       "command": "uv",
